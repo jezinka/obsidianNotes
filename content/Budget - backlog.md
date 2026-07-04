@@ -7,3 +7,6 @@ projekt: "[[Budget Keeper Spring]]"
  - [ ] kolumna kogo dotyczy wydatek
  - [ ] sinking funds
  - [ ] zaplanowane vs wydane
+
+bugi
+- [ ] Sankey nie generuje się dla tych powtórzonych etykiet na wejściu i wyjściu 
